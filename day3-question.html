@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chocolate Day Question</title>
+  <link rel="stylesheet" href="common.css">
+</head>
+
+<body class="dark">
+
+  <div class="card">
+    <h1>HAPPY CHOCOLATE DAY 🍫</h1>
+
+    <p class="msg">
+      Sweet things don’t always come wrapped in gifts.
+      Some connections stick because they feel natural,
+      comforting, and hard to let go of.
+      What do you call that feeling?
+    </p>
+
+    <input id="answer" placeholder="type your answer here">
+
+    <button class="btn-chocolate" onclick="unlock()">
+      Unwrap it →
+    </button>
+
+    <p id="msg"></p>
+  </div>
+
+  <script>
+    function unlock() {
+      const val = document.getElementById("answer").value;
+      if (val === "ATTAchMENT") {
+        window.location.href = "day3-chocolate.html";
+      } else {
+        document.getElementById("msg").innerText =
+          "Too bitter 😅 Try again…";
+      }
+    }
+  </script>
+
+</body>
+</html>

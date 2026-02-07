@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Promise Day Question</title>
+  <link rel="stylesheet" href="common.css">
+</head>
+
+<body class="dark">
+
+  <div class="card">
+    <h1>HAPPY PROMISE DAY 🤞</h1>
+
+    <p class="msg">
+      Promises aren’t always spoken out loud.
+      Sometimes they show up in actions,
+      consistency, and staying even when it’s not easy.
+      What makes a promise truly strong?
+    </p>
+
+    <input id="answer" placeholder="type your answer here">
+
+    <button class="btn-promise" onclick="unlock()">
+      Make it real →
+    </button>
+
+    <p id="msg"></p>
+  </div>
+
+  <script>
+    function unlock() {
+      const val = document.getElementById("answer").value;
+      if (val === "COMMitMENT") {
+        window.location.href = "day5-promise.html";
+      } else {
+        document.getElementById("msg").innerText =
+          "Almost… think long-term 🤍";
+      }
+    }
+  </script>
+
+</body>
+</html>

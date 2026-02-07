@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rose Day Question</title>
+  <link rel="stylesheet" href="common.css">
+</head>
+
+<body class="dark">
+
+  <div class="card">
+    <h1>HAPPY ROSE DAY 🌹</h1>
+
+    <p class="msg">
+      Before flowers, before words, before everything else —
+      what is the very first feeling that comes to your mind
+      when you think of someone special?
+    </p>
+
+    <input id="answer" placeholder="type your answer here">
+
+    <button class="btn-rose" onclick="unlock()">
+      Feel the warmth →
+    </button>
+
+    <p id="msg"></p>
+  </div>
+
+  <script>
+    function unlock() {
+      const val = document.getElementById("answer").value;
+      if (val === "WArmTH") {
+        window.location.href = "day1-rose.html";
+      } else {
+        document.getElementById("msg").innerText =
+          "Hmm… think softer, think closer 🌹";
+      }
+    }
+  </script>
+
+</body>
+</html>

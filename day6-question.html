@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hug Day Question</title>
+  <link rel="stylesheet" href="common.css">
+</head>
+
+<body class="dark">
+
+  <div class="card">
+    <h1>HAPPY HUG DAY 🫂</h1>
+
+    <p class="msg">
+      Some feelings don’t need words at all.
+      They’re felt in closeness, in silence,
+      in moments where everything feels calm and okay.
+      What emotion does a hug give you instantly?
+    </p>
+
+    <input id="answer" placeholder="type your answer here">
+
+    <button class="btn-hug" onclick="unlock()">
+      Feel it →
+    </button>
+
+    <p id="msg"></p>
+  </div>
+
+  <script>
+    function unlock() {
+      const val = document.getElementById("answer").value;
+      if (val === "pEACe") {
+        window.location.href = "day6-hug.html";
+      } else {
+        document.getElementById("msg").innerText =
+          "Close… think calm and safe 🫂";
+      }
+    }
+  </script>
+
+</body>
+</html>

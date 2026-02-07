@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Valentine’s Day</title>
+  <link rel="stylesheet" href="common.css">
+</head>
+
+<body class="valday">
+
+  <div class="card">
+    <h1>HAPPY VALENTINE’S DAY ❤️</h1>
+
+    <p class="msg">
+      Love isn’t loud all the time.
+      It shows up in small moments —
+      in choosing someone every day,
+      in listening, in staying, in caring quietly.
+      It’s warmth, honesty, attachment, comfort,
+      commitment, and peace — all at once.
+      If you’ve reached here,
+      this page is your reminder:
+      you are loved, and you matter.
+    </p>
+
+    <button class="btn-valday" onclick="playFinal()">
+      ❤️
+    </button>
+  </div>
+
+  <!-- AUDIO: auto-plays muted, unmutes on any click -->
+  <audio id="bgm" src="songs/day7.mp3" autoplay muted loop></audio>
+  <script src="common.js"></script>
+
+  <script>
+    function playFinal() {
+      const audio = document.getElementById("bgm");
+      audio.muted = false;
+      audio.play();
+    }
+  </script>
+
+</body>
+</html>

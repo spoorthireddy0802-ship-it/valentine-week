@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Will You Be My Valentine?</title>
+  <link rel="stylesheet" href="common.css">
+
+  <style>
+    .choice-box {
+      position: relative;
+      height: 140px;
+      margin-top: 30px;
+    }
+
+    #yesBtn {
+      background: #ff4d6d;
+      font-size: 18px;
+      padding: 16px 40px;
+      transition: transform 0.3s ease;
+    }
+
+    #noBtn {
+      background: #555;
+      position: absolute;
+      right: 0;
+      top: 0;
+      transition: transform 0.3s ease;
+    }
+  </style>
+</head>
+
+<body class="valday">
+
+  <div class="card">
+    <h1>WILL YOU BE MY VALENTINE? ❤️</h1>
+
+    <p class="msg">
+      No pressure. No drama.<br>
+      Just a simple question with a lot of feeling behind it.
+    </p>
+
+    <div class="choice-box">
+      <button id="yesBtn" class="btn-valday" onclick="yesClicked()">
+        YES ❤️
+      </button>
+
+      <button id="noBtn" class="btn-valday" onclick="moveNo()">
+        NO 😅
+      </button>
+    </div>
+
+    <p id="finalMsg" class="msg" style="margin-top:25px;"></p>
+  </div>
+
+  <!-- AUDIO -->
+<script>
+  const audio = document.getElementById("bgm");
+
+  function unmuteAudio() {
+    audio.muted = false;
+    audio.play();
+    document.removeEventListener("click", unmuteAudio);
+    document.removeEventListener("touchstart", unmuteAudio);
+  }
+
+  document.addEventListener("click", unmuteAudio);
+  document.addEventListener("touchstart", unmuteAudio);
+</script>
+
+  <script src="common.js"></script>
+
+  <script>
+    let scale = 1;
+
+    function moveNo() {
+      const noBtn = document.getElementById("noBtn");
+      const yesBtn = document.getElementById("yesBtn");
+
+      // Move NO randomly but inside card
+      const x = Math.random() * 160 - 80;
+      const y = Math.random() * 80;
+
+      noBtn.style.transform = `translate(${x}px, ${y}px)`;
+
+      // Grow YES but with a limit
+      if (scale < 1.6) {
+        scale += 0.1;
+        yesBtn.style.transform = `scale(${scale})`;
+      }
+    }
+
+    function yesClicked() {
+      document.getElementById("finalMsg").innerHTML =
+        "Okay… you just made this day unforgettable ❤️<br>Happy Valentine’s Day!";
+    }
+  </script>
+
+</body>
+</html>

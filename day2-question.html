@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Propose Day Question</title>
+  <link rel="stylesheet" href="common.css">
+</head>
+
+<body class="dark">
+
+  <div class="card">
+    <h1>HAPPY PROPOSE DAY 💍</h1>
+
+    <p class="msg">
+      Being close to someone isn’t about perfect words.
+      It’s about choosing to be real.
+      If you had to name one thing that makes a connection honest,
+      what would it be?
+    </p>
+
+    <input id="answer" placeholder="type your answer here">
+
+    <button class="btn-propose" onclick="unlock()">
+      Speak your truth →
+    </button>
+
+    <p id="msg"></p>
+  </div>
+
+  <script>
+    function unlock() {
+      const val = document.getElementById("answer").value;
+      if (val === "HONeSTY") {
+        window.location.href = "day2-propose.html";
+      } else {
+        document.getElementById("msg").innerText =
+          "Not quite… think real, not perfect 💭";
+      }
+    }
+  </script>
+
+</body>
+</html>

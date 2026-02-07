@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400&display=swap');
+
+body{
+  margin:0;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:'Poppins',sans-serif;
+  overflow:hidden;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background-repeat:repeat;
+  background-size:60px 60px;
+  opacity:0.18;
+  z-index:-10;
+}
+
+.card{
+  background:rgba(255,255,255,0.96);
+  padding:46px 38px;
+  border-radius:36px;
+  max-width:460px;
+  width:90%;
+  text-align:center;
+  box-shadow:0 30px 70px rgba(0,0,0,0.25);
+}
+
+h1{
+  font-family:'Playfair Display',serif;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.msg{
+  font-size:14px;
+  line-height:1.8;
+}
+
+input{
+  width:80%;
+  padding:12px;
+  border-radius:22px;
+  border:1px solid #ccc;
+  text-align:center;
+}
+
+button{
+  padding:14px 32px;
+  border-radius:40px;
+  border:none;
+  color:white;
+  margin-top:22px;
+  cursor:pointer;
+}
+
+.dark{background:#000;}
+
+.valentine{background:#590d22;}
+.valentine::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ctext y='42' font-size='34'%3E❤️%3C/text%3E%3C/svg%3E");}
+.btn-valentine{background:#c9184a;}
+
+.rose{background:#ffd6e0;}
+.rose::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ctext y='42' font-size='34'%3E🌹%3C/text%3E%3C/svg%3E");}
+.btn-rose{background:#ff4d6d;}
+
+.propose{background:#e9d5ff;}
+.propose::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ctext y='42' font-size='34'%3E💍%3C/text%3E%3C/svg%3E");}
+.btn-propose{background:#8b5cf6;}
+
+.chocolate{background:#f3d2c1;}
+.chocolate::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ctext y='42' font-size='34'%3E🍫%3C/text%3E%3C/svg%3E");}
+.btn-chocolate{background:#7c3f00;}
+
+.teddy{background:#fef6e4;}
+.teddy::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ctext y='42' font-size='34'%3E🧸%3C/text%3E%3C/svg%3E");}
+.btn-teddy{background:#d97706;}
+
+.promise{background:#dbeafe;}
+.promise::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ctext y='42' font-size='34'%3E🤞%3C/text%3E%3C/svg%3E");}
+.btn-promise{background:#2563eb;}
+
+.hug{background:#ffe4e6;}
+.hug::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ctext y='42' font-size='34'%3E🫂%3C/text%3E%3C/svg%3E");}
+.btn-hug{background:#fb7185;}
+
+.valday{background:#800f2f;}
+.valday::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Ctext y='42' font-size='34'%3E❤️%3C/text%3E%3C/svg%3E");}
+.btn-valday{background:#ff4d6d;}
+
+.fall{
+  position:fixed;
+  top:-60px;
+  animation:fall linear;
+  z-index:-5;
+}
+@keyframes fall{to{transform:translateY(120vh);}}
